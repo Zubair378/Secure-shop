@@ -1,0 +1,36 @@
+
+Customer: mugheesa
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------
+2001      saad           1200      11        human     
+2002      sofa           1300      13        aramwala  
+2003      banana         1500      44        khanewala 
+Customer: mugheesa
+---------------------------------------------------------
+2001      saad           1200      11        human     
+2002      sofa           1300      13        aramwala  
+2003      banana         1500      44        khanewala 
+Customer: mugheesa
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------
+2001      saad           1200      11        human     
+2002      sofa           1300      13        aramwala  
+2003      banana         1500      44        khanewala 
+Customer: mugheesa
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------
+2001      saad           1200      11        human     
+2002      sofa           1300      13        aramwala  
+2003      banana         1500      44        khanewala 
+Customer: mugheesa
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------
+Customer: 2002
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------
+2001      saad           1200      11        human     
+2002      sofa           1300      13        aramwala  
+2003      banana         1500      44        khanewala123
+Customer: 2002
+ID        Name           Price     Quantity  Category  
+---------------------------------------------------------

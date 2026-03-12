@@ -1,0 +1,4158 @@
+employee username|zubair
+customer name    |ali
+timestamp |Sun Dec  8 15:44:14 2024
+
+product id| 2001
+product name| kukar
+product price|200
+employee username|zubair
+customer name    |huzaifa
+timestamp |Sun Dec  8 16:26:10 2024
+
+product id| 2002
+product name| ohno
+product price|1200
+employee username|usman
+customer name    |6
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 2001
+product name| asasa
+product price|0
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41
+employee username|usman
+customer name    |
+timestamp |Tue Dec 10 15:15:57 2024
+
+product id| 341
+product name| 
+product price|4.59163e-41

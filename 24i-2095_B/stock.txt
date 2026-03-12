@@ -1,0 +1,4 @@
+2003 mobile 1200 12 dekhnewali
+2003 banana 1500 16 khanewala
+2004 milk 1700 -100 fruits
+2006 ali 13000 12 human
