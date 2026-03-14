@@ -6,12 +6,6 @@ SecureShop is a console-based C++ shopping management system.
 
 It provides role-based access for Admin, Employee, and Customer users, along with text-file based record handling for stock, sales, support, feedback, and user credentials.
 
-
-<img width="1526" height="455" alt="image" src="https://github.com/user-attachments/assets/bbfe74e0-2dcb-4fce-8755-575cbcd09c3d" />
-
-
-
-
 ## Project Highlights
 
 - Role-based login system:
@@ -79,34 +73,35 @@ The project uses text files as a lightweight data layer.
 
 ## How to Run
 
-1. Clone the repository:
+1. Open terminal in this project folder:
 
 ```bash
-git clone https://github.com/abdul-m01z/Secure-Shop
+cd 24i-2095_B
 ```
 
-2. Navigate to the project directory:
+2. Compile the code using a C++ compiler:
 
 ```bash
-cd Secure-Shop
+g++ reg_log.cpp -o secure_shop.exe
 ```
 
-3. Compile the code using a C++ compiler:
-
-```bash
-g++ reg_log.cpp -o secure_shop
-```
-
-4. Run the executable:
-
-```bash
-./secure_shop
-```
-
-On PowerShell, run:
+3. Run the executable (PowerShell / Command Prompt):
 
 ```powershell
 .\secure_shop.exe
+```
+
+4. Run the executable (Git Bash):
+
+```bash
+./secure_shop.exe
+```
+
+Optional clone workflow:
+
+```bash
+git clone https://github.com/Zubair378/Secure-shop.git
+cd Secure-shop
 ```
 
 Note:
